@@ -322,6 +322,15 @@ Haptics are assigned via its name: gestureTracker.shoulderWeaponRight.haptics.en
 
 Multiple haptics can be assigned using a list (e.g. to asign vest and arm haptics).
 
+### Profile-defined haptics
+
+Profiles can load and trigger custom `.tact` pattern files directly, without requiring those patterns to be added to `tovr_companion.py`.
+
+Both profile-defined haptics and the default haptics support intensity adjustment. Duration and intensity can be configured independently. If setting both, preserve the order in which the duration and intensity settings are specified.
+
+Missing pattern files are handled more gracefully.
+
+
 **Available haptics:**
  - `Chainsword_L`
  - `Equip From Left to Left`
